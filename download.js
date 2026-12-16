@@ -1,8 +1,9 @@
-import { siteLanguage } from './site-language.js?v=2'
+import { refreshInstaller } from './config.js?v=107'
+import { siteLanguage } from './site-language.js?v=4'
 import './effects.js?v=2'
 
 siteLanguage({
-  title: ['تحميل Pilot لنظام Windows', 'Download Pilot for Windows'],
+  title: ['تحميل Pilot لنظام Windows — وكيل ذكاء اصطناعي لسطح المكتب', 'Download Pilot for Windows — Desktop AI Agent'],
   nav: ['التنقل الرئيسي', 'Main navigation'],
   home: ['الرئيسية', 'Home'],
   plans: ['الباقات', 'Plans'],
@@ -21,3 +22,5 @@ siteLanguage({
   step3Body: ['شغّل Pilot وسجّل بنفس البريد الذي اشتركت به — سيظهر رصيدك ومحادثاتك فوراً. ثم افتح مشروعك وقل للمساعد ما تريد بناؤه.', 'Launch Pilot and sign in with the same email you subscribed with — your credits and chats appear instantly. Then open your project and tell the agent what to build.'],
   release: ['تفاصيل الإصدار على GitHub', 'Release details on GitHub']
 })
+
+refreshInstaller().catch(error => console.warn('Pilot version check failed', error))
