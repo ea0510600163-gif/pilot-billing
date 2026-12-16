@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ea0510600163-gif.github.io/pilot-billing/sitemap.xml
+Sitemap: https://pilotdesktop.com/sitemap.xml

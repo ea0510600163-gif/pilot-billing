@@ -14,12 +14,12 @@
 
 ## Pages
 
-- Home: https://ea0510600163-gif.github.io/pilot-billing/
-- Plans (Pilot credits): https://ea0510600163-gif.github.io/pilot-billing/plans.html
-- Download: https://ea0510600163-gif.github.io/pilot-billing/download.html
-- Sign in: https://ea0510600163-gif.github.io/pilot-billing/sign-in.html
-- Privacy policy: https://ea0510600163-gif.github.io/pilot-billing/privacy.html
-- Terms: https://ea0510600163-gif.github.io/pilot-billing/terms.html
+- Home: https://pilotdesktop.com/
+- Plans (Pilot credits): https://pilotdesktop.com/plans
+- Download: https://pilotdesktop.com/download
+- Sign in: https://pilotdesktop.com/sign-in
+- Privacy policy: https://pilotdesktop.com/privacy
+- Terms: https://pilotdesktop.com/terms
 
 ## Links
 
